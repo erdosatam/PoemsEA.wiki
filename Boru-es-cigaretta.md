@@ -129,7 +129,7 @@ Ott vitorlázik mélytengeri álmunk.
 ```
 <div style="page-break-after: always;"></div>  
 
-## Cigiszünet
+## Ború és cigaretta
 
 ```
 Kint, a kertben a bőr, mint rongy omlik a földre,
